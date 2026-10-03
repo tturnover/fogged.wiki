@@ -4,11 +4,11 @@ Almost everything the murk does to the world is data, so a datapack can change i
 
 | You want to… | Use | Page |
 |---|---|---|
-| Turn one block or item into another under the murk | `fogged:murk_transform` recipe | [[Murk Transforms|Datapack Murk Transforms]] |
-| Make the murk remove, spare, douse or snuff a block | block tags | [[Tags|Datapack Tags]] |
-| Let a mob live under the fog | entity tag | [[Tags|Datapack Tags]] |
-| Turn off or override a built-in pack | pack list or override files | [[Built-in Packs|Datapack Built-in Packs]] |
-| Change where karst towers generate | biome modifier and structure sets | [[Worldgen|Datapack Worldgen]] |
+| Turn one block or item into another under the murk | `fogged:murk_transform` recipe | [[Datapack Murk Transforms]] |
+| Make the murk remove, spare, douse or snuff a block | block tags | [[Datapack Tags]] |
+| Let a mob live under the fog | entity tag | [[Datapack Tags]] |
+| Turn off or override a built-in pack | pack list or override files | [[Datapack Built-in Packs]] |
+| Change where karst towers generate | biome modifier and structure sets | [[Datapack Worldgen]] |
 
 ## Pack layout
 
