@@ -5,6 +5,7 @@ Almost everything the murk does to the world is data, so a datapack can change i
 | You want to… | Use | Page |
 |---|---|---|
 | Turn one block or item into another under the murk | `fogged:murk_transform` recipe | [[Datapack Murk Transforms]] |
+| Turn several blocks at once, depending on their neighbours *(alpha)* | `fogged:murk_sequence` recipe | [Murk Sequences](Datapack-Murk-Transforms#murk-sequences-alpha) |
 | Make the murk remove, spare, douse or snuff a block | block tags | [[Datapack Tags]] |
 | Let a mob live under the fog | entity tag | [[Datapack Tags]] |
 | Turn off or override a built-in pack | pack list or override files | [[Datapack Built-in Packs]] |

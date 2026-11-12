@@ -60,6 +60,30 @@ transforms = [
 ]
 ```
 
+### Sequences (alpha)
+
+> **Alpha only:** `1.7.0-alpha.fog-crafting-sequences` test build, not in a release yet.
+
+A line with `+` is a **column of blocks**, written from the bottom up. The blocks convert together, and only when the whole column is there:
+
+```
+a + b [+ ...] = x + y [+ ...] [@depth] [!silent]
+```
+
+- Each block on the left needs one target on the right, in the same order.
+- Write `~` as a target to leave that block as it is. It then only has to be there, as a condition.
+- Commas, globs and tags work on the left as usual. Counts aren't allowed.
+- Sequences run before every other entry. JEI shows them under "Murk Sequence".
+
+```toml
+transforms = [
+  "farmland+#crops=dead_brain_coral_block+dead_brain_coral",
+  "#sand+cactus=~+dead_bush"
+]
+```
+
+For blocks side by side, or facing any direction, use a `fogged:murk_sequence` recipe. See [[Datapack Murk Transforms]].
+
 Entries here run before the built-in scour, so they override it. Don't point one rule's output at something another rule converts, because it will be converted again on the next pass.
 
 ### From a datapack or mod

@@ -18,6 +18,7 @@ The murk is not fixed. It rises and falls over the days and over each day, so th
   - [[Debug|Config Debug]]: render diagnostics (client)
 - [[Datapacks]]: building datapacks for Fogged
   - [[Murk Transforms|Datapack Murk Transforms]]: the `fogged:murk_transform` recipe
+    - [Murk Sequences](Datapack-Murk-Transforms#murk-sequences-alpha): *(alpha)* the `fogged:murk_sequence` recipe, for several blocks at once
   - [[Tags|Datapack Tags]]: every tag the mod reads
   - [[Built-in Packs|Datapack Built-in Packs]]: the 8 shipped packs, and how to turn off or override them
   - [[Worldgen|Datapack Worldgen]]: karst tower biome modifier and structures
