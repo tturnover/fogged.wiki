@@ -62,7 +62,7 @@ transforms = [
 
 ### Sequences (alpha)
 
-> **Alpha only:** `1.7.0-alpha.fog-crafting-sequences` test build, not in a release yet.
+> **Alpha only:** `1.7.0-alpha.1.17` test build (alpha 1.17), not in a release yet.
 
 A line with `+` is a **column of blocks**, written from the bottom up. The blocks convert together, and only when the whole column is there:
 

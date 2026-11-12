@@ -102,7 +102,7 @@ Run `/reload` after editing.
 
 ## Murk sequences (alpha)
 
-> **Alpha only:** `1.7.0-alpha.fog-crafting-sequences` test build, not in a release yet.
+> **Alpha only:** `1.7.0-alpha.1.17` test build (alpha 1.17), not in a release yet.
 
 A `fogged:murk_sequence` recipe converts **several blocks at once**, judged by how they stand together rather than by what each block is alone. A crop on farmland, a torch on a log, a lantern under a chain. Either every part matches and they all convert together, or nothing happens.
 
