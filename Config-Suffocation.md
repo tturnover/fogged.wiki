@@ -11,6 +11,7 @@ This section covers what the murk does to players and mobs, and how much worse i
 | `depthScaling` | `true` | | Deeper is worse: air drains faster and nozzle-filter breathing spheres shrink. |
 | `depthScalingBlocks` | `5.0` | 0 – 512 | Blocks per depth step. |
 | `depthScalingPercent` | `5.0` | 0 – 100 | Percent change per step. Steps compound and partial steps count. At 10 blocks deep: air ×1.05², radius ×0.95². |
+| `fogWalkerFilterBlacklist` | `[]` | list | *Alpha only (1.7 Alpha 2).* Intake filters that won't fit into a [[Fog Walker]]: item ids, or `#tags`. A fitted filter catches one block of murk per second of breathing, faster deeper down, so its capacity is how many seconds it lasts at the boundary. |
 
 ## Mobs
 

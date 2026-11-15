@@ -9,6 +9,8 @@
 - [[Visuals|Config Visuals]]
 - [[Debug|Config Debug]]
 
+**[Fog Walker (alpha)](Fog-Walker)**
+
 **[[Datapacks]]**
 - [[Murk Transforms|Datapack Murk Transforms]]
   - [Murk Sequences (alpha)](Datapack-Murk-Transforms#murk-sequences-alpha)

@@ -16,6 +16,7 @@ The murk is not fixed. It rises and falls over the days and over each day, so th
   - [[Compat|Config Compat]]: Thirst Was Taken, Cold Sweat, Sable
   - [[Visuals|Config Visuals]]: the plane, foam, dither, vapour and motes (client)
   - [[Debug|Config Debug]]: render diagnostics (client)
+- [[Fog Walker]]: *(alpha)* a diving suit that breathes the murk through a filter
 - [[Datapacks]]: building datapacks for Fogged
   - [[Murk Transforms|Datapack Murk Transforms]]: the `fogged:murk_transform` recipe
     - [Murk Sequences](Datapack-Murk-Transforms#murk-sequences-alpha): *(alpha)* the `fogged:murk_sequence` recipe, for several blocks at once
